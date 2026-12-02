@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Build C++ (MSVC)
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+*.pch
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.exe
+
+# Build .NET (C#)
+bin/
+obj/
+*.dll
+*.deps.json
+*.runtimeconfig.json
+
+# Saídas e dumps temporários
+DumpOutput_dnSpy/
+DummyDll/
+*.dat
+
+# Android (mantido apenas localmente / não público por enquanto)
+Mdeobfuscator.Android/

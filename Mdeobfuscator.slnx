@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Mdeobfuscator/Mdeobfuscator.vcxproj" Id="f5a9106c-4e3b-4387-9add-c9333e398d17" />
+  <Project Path="Mdeobfuscator/Mdeobfuscator.Compiler.csproj" />
+</Solution>
